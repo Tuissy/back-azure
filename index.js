@@ -8,7 +8,7 @@ app.get('/', (req, res) => {
   res.json({
     mensaje: 'Backend desplegado automaticamente en Azure con Github Actions',
     curso: 'Infraestructura y Cómputo en la Nube',
-    versoin: '2.0',
+    version: '2.0',
     hora_servidor: new Date().toISOString()
   });
 });
