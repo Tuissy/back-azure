@@ -1,0 +1,4 @@
+env:
+  REGISTRY: acrbackhector.azurecr.io  
+  IMAGE_NAME: back-api
+  WEBAPP_NAME: back-hector               
